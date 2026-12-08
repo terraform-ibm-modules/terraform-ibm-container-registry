@@ -9,7 +9,7 @@ The submodule can be used without the root module to set the pull traffic and st
 ```hcl
 
 # Upgrade plan:
-module "upgrade-plan" {
+module "upgrade_plan" {
   source  = "terraform-ibm-modules/container-registry/ibm//modules/plan"
   version = "X.X.X" # Replace "X.X.X" with a release version to lock into a specific release
   container_registry_endpoint = "us.icr.io"

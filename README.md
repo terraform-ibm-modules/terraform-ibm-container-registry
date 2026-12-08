@@ -53,7 +53,7 @@ module "namespace" {
   images_per_repo   = 2
 }
 
-module "upgrade-plan" {
+module "upgrade_plan" {
   source  = "terraform-ibm-modules/container-registry/ibm//modules/plan"
   version = "X.Y.Z" # Replace "X.Y.Z" with a release version to lock into a specific release
 }
