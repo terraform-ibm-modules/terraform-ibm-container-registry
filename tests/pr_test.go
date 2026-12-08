@@ -50,6 +50,7 @@ func setupFullyConfigurableOptions(t *testing.T, prefix string) *testschematic.T
 		Tags:                   []string{"test-schematic"},
 		DeleteWorkspaceOnFail:  false,
 		WaitJobCompleteMinutes: 60,
+		TerraformVersion:       "terraform_v1.14",
 	})
 
 	options.TerraformVars = []testschematic.TestSchematicTerraformVar{
@@ -142,7 +143,7 @@ func TestRunExistingResourcesExample(t *testing.T) {
 		assert.NotNil(t, output, "Expected some output")
 	}
 
-	// Check if "DO_NOT_DESTROY_ON_FAILURE" is set.
+	// Check if "DO_NOT_DESTROY_ON_FAILURE" is set
 	envVal, _ := os.LookupEnv("DO_NOT_DESTROY_ON_FAILURE")
 	// Destroy the temporary existing resources if required
 	if t.Failed() && strings.ToLower(envVal) == "true" {
