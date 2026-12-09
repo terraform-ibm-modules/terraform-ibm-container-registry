@@ -92,7 +92,7 @@
               }
             ]
           },
-          "terraform_version": "1.12.2",
+          "terraform_version": "1.14.9",
           "schematics_env_values": {
             "value": "[{\"name\": \"API_DATA_IS_SENSITIVE\",\"value\": \"true\",\"secure\": false,\"hidden\": true}]"
           },
