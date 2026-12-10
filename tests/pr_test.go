@@ -50,6 +50,7 @@ func setupFullyConfigurableOptions(t *testing.T, prefix string) *testschematic.T
 		Tags:                   []string{"test-schematic"},
 		DeleteWorkspaceOnFail:  false,
 		WaitJobCompleteMinutes: 60,
+		TerraformVersion:       "terraform_v1.14",
 	})
 
 	options.TerraformVars = []testschematic.TestSchematicTerraformVar{

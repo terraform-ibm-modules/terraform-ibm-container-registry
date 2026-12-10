@@ -9,7 +9,7 @@ The submodule can be used without the root module to set the pull traffic and st
 ```hcl
 
 # Upgrade plan:
-module "upgrade-plan" {
+module "upgrade_plan" {
   source  = "terraform-ibm-modules/container-registry/ibm//modules/plan"
   version = "X.X.X" # Replace "X.X.X" with a release version to lock into a specific release
   container_registry_endpoint = "us.icr.io"
@@ -44,9 +44,8 @@ You need the following permissions to run this module.
 
 | Name | Version |
 | ---- | ------- |
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0 |
-| <a name="requirement_ibm"></a> [ibm](#requirement\_ibm) | >= 1.89.0, < 3.0.0 |
-| <a name="requirement_restapi"></a> [restapi](#requirement\_restapi) | >= 2.0.1, < 3.0.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.14.0 |
+| <a name="requirement_ibm"></a> [ibm](#requirement\_ibm) | >= 2.11.0, < 3.0.0 |
 
 ### Modules
 
@@ -56,8 +55,7 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
-| [restapi_object.container_registry_storage_quota](https://registry.terraform.io/providers/Mastercard/restapi/latest/docs/resources/object) | resource |
-| [restapi_object.container_registry_traffic_quota](https://registry.terraform.io/providers/Mastercard/restapi/latest/docs/resources/object) | resource |
+| [ibm_cr_quota.quota](https://registry.terraform.io/providers/ibm-cloud/ibm/latest/docs/resources/cr_quota) | resource |
 
 ### Inputs
 
